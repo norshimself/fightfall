@@ -1,15 +1,53 @@
-ShoD2P51OWOWwwsY8H58/TQ2wuyeVN/SmDngaohxKsyEjBUUJXM2NUYMJ/a6HSMRoKWkJqMCe9php61R9dq0Bg==
+hdkH/vXQ/jeqadZLk1uSDPvGg1LVEp8LmtcSSmxHwzgFIN99sWSNCg/iX6/TbQjv/GfUWOit6vup02WbpUbGCg==
 {
  "format": 1,
- "serial": 1798656114,
- "news": "Three new super moves, a new film and all new menus.",
- "featured": "karate",
+ "serial": 1798667886,
+ "news": "Ruri is drawn anew, from head to toe, and Kage has a new picture.",
+ "featured": "ruri",
  "launcher": {
   "version": "",
   "platforms": null,
   "oldest": "1.0.0"
  },
  "versions": [
+  {
+   "version": "0.20",
+   "notes": "# NEW\n- Ruri is drawn anew, from head to toe: a new face, a sleeveless kimono with blue flames, bandaged arms and wooden sandals.\n- Every pose of hers is new, and so are her big picture and her part in the opening film.\n\n# LOOKS\n- Ruri's fire now reaches exactly as far as her blows hit.\n- Her claw and heavy attacks leave real blue fire behind.\n- Her sprint has twice as many drawings.\n- Kage has a new big picture, with one hand raised like a snake.\n\n# BALANCE\n- Ruri can now be hit in the face while she runs. High attacks used to go through it.\n\n# ONLINE\n- Everybody needs 0.20 to play together.",
+   "platforms": {
+    "darwin": {
+     "name": "fightfall-0.20-darwin.ffpack",
+     "size": 117891519,
+     "sha256": "b676d672a57d41ff9b382fb588ca1d008c5480900aeef7e727c0ef11c0292ae6",
+     "sig": "ksa6QYJYjFI8XZPJGsln7vpLr/ZiiDiQgEafdyPuE+mvqqXQEy5bSVC4mRifqyIkrsqtVmvov5Pxyzf5yHW9AQ=="
+    },
+    "windows": {
+     "name": "fightfall-0.20-windows.ffpack",
+     "size": 133235255,
+     "sha256": "2c28abd63ecca9d8f2d7b12b0bdc8f993780c4c260e4e4cf561344957d6a9895",
+     "sig": "M6ch8wFFt8BhcwqSD6fwLPF1h7pZp5lMY5A0l8jf0IRrK0Sri5VvoYtMiojt6kAdihUdUGMX4PV/60kCu3MfBg=="
+    }
+   },
+   "patches": [
+    {
+     "name": "fightfall-0.20-from-0.19-darwin.ffpatch",
+     "size": 94246283,
+     "sha256": "187193299b460f3c6b65672f99b064cf58d832ceeea6b3ecbb11b5df0786df99",
+     "sig": "n6Z5DezvVmMvgVRYQuLX9mAQUeTRgDGvEiJBDRA8ZKJppTfC8Yn+MGUS0/qiYabI1jIUz/w7+NdIbvDXtZf3Dw==",
+     "from": "0.19",
+     "system": "darwin"
+    },
+    {
+     "name": "fightfall-0.20-from-0.19-windows.ffpatch",
+     "size": 94245244,
+     "sha256": "b9b0fc8617de7dec988e1dbd82ead79ac4570fdc505cbcc89055d2ae93076b28",
+     "sig": "XYegsHX/yoWtNmdtxc9uOWJFX+F91353xo36zhIR7tuREm6cIS38k5lRXJpXHYrrd7wJWoYtj7e8OtNbQ/xRBg==",
+     "from": "0.19",
+     "system": "windows"
+    }
+   ],
+   "day": "2026-12-30",
+   "picture": "ruri"
+  },
   {
    "version": "0.19",
    "notes": "# NEW\n- New super moves: Kage calls a king cobra out of the mist, Blacktail's ship breaks out of a wave, and Shion's giant bat bites the heart.\n- A new opening film: one lantern goes through the night, past all eight fighters.\n- All menus, the lobby, the versus screen and the results are new, in ink and paper.\n- Choose your fighter and color with one press. All eight stand in one row.\n- The tutorial has twelve small steps, with parries, grabs and breaking free.\n\n# LOOKS\n- New faces in every pose for Ruri, Kage, Blacktail and Shion.\n- Shijima has his true colors back: natural skin and a steel blade.\n- Ruri's broken chain is gone.\n- The maps are calmer, so you see the fighters better.\n\n# BALANCE\n- All eight fighters win more evenly, also against the computer and with four players.\n- Iraka's orb pulls only once in a combo. The next one throws them off.\n- Whatever is thrown at you is gone once you parry it.\n- Shion's dive ends in a slam on both sides.\n- Ruri's tapped down heavy is a small, slow fire along the ground.\n- Hina's shrine gate comes down twice as fast.\n\n# ONLINE\n- The lobby tells you what to do now, and how good the connection is.\n- To join, it offers the code you copied.\n- The fight goes on at full pace while the options are open.\n- Everybody needs 0.19 to play together.\n\n# FIXES\n- With three or four players in a small window, the camera shows all of them.\n- LOCAL VERSUS against the computer no longer gets stuck.\n- FLASH EFFECTS and SCREEN SHAKE are respected in more places.\n- A damaged settings file no longer loses everything.\n- The clock counts real seconds.",

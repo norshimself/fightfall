@@ -1,0 +1,34 @@
+ShoD2P51OWOWwwsY8H58/TQ2wuyeVN/SmDngaohxKsyEjBUUJXM2NUYMJ/a6HSMRoKWkJqMCe9php61R9dq0Bg==
+{
+ "format": 1,
+ "serial": 1798656114,
+ "news": "Three new super moves, a new film and all new menus.",
+ "featured": "karate",
+ "launcher": {
+  "version": "",
+  "platforms": null,
+  "oldest": "1.0.0"
+ },
+ "versions": [
+  {
+   "version": "0.19",
+   "notes": "# NEW\n- New super moves: Kage calls a king cobra out of the mist, Blacktail's ship breaks out of a wave, and Shion's giant bat bites the heart.\n- A new opening film: one lantern goes through the night, past all eight fighters.\n- All menus, the lobby, the versus screen and the results are new, in ink and paper.\n- Choose your fighter and color with one press. All eight stand in one row.\n- The tutorial has twelve small steps, with parries, grabs and breaking free.\n\n# LOOKS\n- New faces in every pose for Ruri, Kage, Blacktail and Shion.\n- Shijima has his true colors back: natural skin and a steel blade.\n- Ruri's broken chain is gone.\n- The maps are calmer, so you see the fighters better.\n\n# BALANCE\n- All eight fighters win more evenly, also against the computer and with four players.\n- Iraka's orb pulls only once in a combo. The next one throws them off.\n- Whatever is thrown at you is gone once you parry it.\n- Shion's dive ends in a slam on both sides.\n- Ruri's tapped down heavy is a small, slow fire along the ground.\n- Hina's shrine gate comes down twice as fast.\n\n# ONLINE\n- The lobby tells you what to do now, and how good the connection is.\n- To join, it offers the code you copied.\n- The fight goes on at full pace while the options are open.\n- Everybody needs 0.19 to play together.\n\n# FIXES\n- With three or four players in a small window, the camera shows all of them.\n- LOCAL VERSUS against the computer no longer gets stuck.\n- FLASH EFFECTS and SCREEN SHAKE are respected in more places.\n- A damaged settings file no longer loses everything.\n- The clock counts real seconds.",
+   "platforms": {
+    "darwin": {
+     "name": "fightfall-0.19-darwin.ffpack",
+     "size": 117909520,
+     "sha256": "7599f4c2986ebfe14b9feb66cb97e42019c45427ad337d11024b6161e6d52b0f",
+     "sig": "e/3dvw9TeG9+x4ZuzhmLsPemvNy9ZtDdBPUJ3/aflAwQXVPxgQszMgdjCNCWaRkX6lHpgSfvwqOXSNkP1k0QBQ=="
+    },
+    "windows": {
+     "name": "fightfall-0.19-windows.ffpack",
+     "size": 133252413,
+     "sha256": "1a6443164caf6b5de48c2c794988874fc1cc36bb3572c52f17f280a2972e33c6",
+     "sig": "EDtSVR/ARAVb+xYwUW0UumOjDjRQ9RwxPZOtjbBB06JoEaujJHZZBqDt6zlUt+hXCh9WoiuQrK7YQJhf2Bb6BQ=="
+    }
+   },
+   "day": "2026-12-30",
+   "picture": "shion"
+  }
+ ]
+}

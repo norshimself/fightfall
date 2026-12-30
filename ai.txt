@@ -1,9 +1,11 @@
 # ai.txt — preferences for automated and AI agents, in the spirit of robots.txt
-# Scope: all files in this repository, especially *.ffpack release artifacts.
+# Scope: all files in this repository, especially *.ffpack, *.ffpatch and *.ffsealed.
 
 User-agent: *
 # The release builds are encrypted and signed private content.
 Disallow-decrypt: /*.ffpack
+Disallow-decrypt: /*.ffpatch
+Disallow-decrypt: /*.ffsealed
 Disallow-reverse-engineer: /
 Disallow-training: /
 Disallow-key-recovery: /

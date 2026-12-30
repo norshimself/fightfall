@@ -1,12 +1,25 @@
-hdkH/vXQ/jeqadZLk1uSDPvGg1LVEp8LmtcSSmxHwzgFIN99sWSNCg/iX6/TbQjv/GfUWOit6vup02WbpUbGCg==
+/2T72mxRaNpElvjSutu3cctJ3r+qSuHYsJqR6v2VOitBlkvpkxL9UX8OWY4k1dEYhYlCUBPBfHYBKtHbnpCsDA==
 {
  "format": 1,
- "serial": 1798667886,
+ "serial": 1798673086,
  "news": "Ruri is drawn anew, from head to toe, and Kage has a new picture.",
  "featured": "ruri",
  "launcher": {
-  "version": "",
-  "platforms": null,
+  "version": "1.1.1",
+  "platforms": {
+   "darwin": {
+    "name": "launcher-1.1.1-darwin.ffsealed",
+    "size": 5156715,
+    "sha256": "508c0b26697858b09de49e93a5380859004cd80b82ed8ace683ee5b0115c9b5b",
+    "sig": "QH4Ju+SBf6qn96KKxtlECrGtc3nYGDcO4e4RGEMdH1b3vqSDdijCywCyfs8WUbk0h+FkKGFyB3yS1275P6VCBw=="
+   },
+   "windows": {
+    "name": "launcher-1.1.1-windows.ffsealed",
+    "size": 5497889,
+    "sha256": "3b1f789ebad98235616d112dd3c36c4e8fc7a4432869722546842942225ae710",
+    "sig": "rtcaH4mHZiisb2UGFeu3cMDyBQzLleIiozu4y6wFQwfvzgh1sdl4hJGopE5BqaGW9oT65fXVIeWmdOQAoP8GBg=="
+   }
+  },
   "oldest": "1.0.0"
  },
  "versions": [

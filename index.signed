@@ -1,9 +1,9 @@
-iPD0qQFl3kxO3bKKQbCAQN67CcjglzLGb5Ho7Fj5XLACNR8ZR4N/YyNrltPq/QRuxNyEEU7um06Vxl4mOxUjCw==
+kzJFVHOhZyoD0ihZ9k3RHwm7oHKqC/j51gJecP8/ElhHP77DBvvHd+Ku01JghYo3OMEQ8DvDUve5tU2w8QJODQ==
 {
  "format": 1,
- "serial": 1798731381,
- "news": "Shion is now Lilith, with new moves, and all four maps are made anew.",
- "featured": "shion",
+ "serial": 1798754071,
+ "news": "Seven fighters now have six colors of their own.",
+ "featured": "karate",
  "launcher": {
   "version": "1.1.1",
   "platforms": {
@@ -23,6 +23,60 @@ iPD0qQFl3kxO3bKKQbCAQN67CcjglzLGb5Ho7Fj5XLACNR8ZR4N/YyNrltPq/QRuxNyEEU7um06Vxl4m
   "oldest": "1.0.0"
  },
  "versions": [
+  {
+   "version": "0.22",
+   "notes": "# NEW\n- Akari, Shijima, Iraka, Ruri, Blacktail, Kage and Lilith each have six colors of their own.\n- Ruri's fire and Blacktail's ship change with their colors.\n\n# BALANCE\n- The computer on HARD plays all eight fighters about equally well in a duel.\n\n# FIXES\n- Shijima's heavy side attack no longer shows a second face.\n- The Wreck's card in the map menu shows the ship as it is now.\n- Cards in the map menu no longer show platforms that only come later in the fight.\n\n# ONLINE\n- 0.22 and 0.21 can play together.",
+   "platforms": {
+    "darwin": {
+     "name": "fightfall-0.22-darwin.ffpack",
+     "size": 118260443,
+     "sha256": "d5169cec1e2e7a67db5e2b283c7d5798623b46f653bf4ef3676bdeb6993c0f28",
+     "sig": "FYyRSayK5/oN2biSffPv64V72y6gjY38mVul+zcKl1dbKPxgSKOFZe5YC+LKcMHchaJzCduAik6g8amIU8iTCQ=="
+    },
+    "windows": {
+     "name": "fightfall-0.22-windows.ffpack",
+     "size": 136489608,
+     "sha256": "7f6591fac9cc720ed1b9b64c3204670a797c14b2a2a8feaaa462dce993600635",
+     "sig": "asJZfT0X4nv2YTsTXJ+5puhm+d/imHXBlyX++boi7xpLz76mTOkJE6O6AjG4ttb6yEE89R6IWSIQXf2u/gP1Cw=="
+    }
+   },
+   "patches": [
+    {
+     "name": "fightfall-0.22-from-0.20-darwin.ffpatch",
+     "size": 15227246,
+     "sha256": "735e1688cef5fc911da5eae894ddbb8576ee4a2495aaa7a8dfe24a40fa7a5f6c",
+     "sig": "9Epm9VkslV1JR6ch33oqzexKNKeVr+aIQWQLSZlVynjxh/k8ELvPF+Z6EmnxEisx1RY8ngNGgLIKF/Vos5EqBA==",
+     "from": "0.20",
+     "system": "darwin"
+    },
+    {
+     "name": "fightfall-0.22-from-0.20-windows.ffpatch",
+     "size": 18542908,
+     "sha256": "f2a8fb7bc0b66b9d383cc9b8ca0bdc843249018ece2f47d4e33c833fe59ba0bf",
+     "sig": "/gfek07SxToaF0FcAIGj/RDdzjY+XqEx0XjIFJLAcAVRxBXPWG2uvtC/QhqoxfN3HRtI1+BS4pjtyXlMuA6oBA==",
+     "from": "0.20",
+     "system": "windows"
+    },
+    {
+     "name": "fightfall-0.22-from-0.21-darwin.ffpatch",
+     "size": 8245487,
+     "sha256": "2a590b025c81fddd954bcf4500c4e35c6ace2f3abf4c92acf5ece354d6d9e516",
+     "sig": "r5sMUpZ0OwpEE9A7vhHF2Ngs3WDQ1W6D2f4ebAKi+Ly2qKGHgxnF5XyXTJjQfdHJ3aOlxQjPfRtWTNRV9Q5LBg==",
+     "from": "0.21",
+     "system": "darwin"
+    },
+    {
+     "name": "fightfall-0.22-from-0.21-windows.ffpatch",
+     "size": 11559931,
+     "sha256": "b95bdd3ff7159ca07565dc1c5a7414a1c45c4579f6415c6c2b0ffc9cb43275d7",
+     "sig": "30bOUmqunbmd3gBI8Tw3fseJ29nYKC9sB+CKRgGbzUOEXfz6EWOAwGA27IZImnH9Lt7+bHDYXWyHa5zmznUnCA==",
+     "from": "0.21",
+     "system": "windows"
+    }
+   ],
+   "day": "2026-12-31",
+   "picture": "karate"
+  },
   {
    "version": "0.21",
    "notes": "# NEW\n- Shion is now Lilith, with a new look and new moves.\n- Her hits fill a red bar. When it is full, desire takes her for ten seconds, and she is stronger.\n- Her kiss confuses: for one second, left is right for whoever it meets.\n- All four maps are made anew. Each has a size for two players and a larger one for three and four.\n- Sword Foundry: a forge hall over a living shadow, with hands, eyes and a beast in it.\n- Drowned Temple: you fight on roofs and bell towers, and the bells swing when you hit hard.\n- Mirror City: the old houses, the bridge and the crane boat are back. With two players, the second knockout breaks the bridge.\n- The Wreck: a longer ship for three and four players.\n\n# LOOKS\n- Platforms stand on something or hang from something. None just floats.\n- Lilith has one face in every pose, and it shows what she feels.\n- Ruri has a bandage on her right arm only.\n- When somebody falls in a duel, the camera stays a moment, so you see where.\n\n# FIXES\n- The Wreck: what looks solid can be stood on, and no platform is half invisible.\n\n# ONLINE\n- Everybody needs 0.21 to play together.",

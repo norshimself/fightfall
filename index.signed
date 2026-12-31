@@ -1,9 +1,9 @@
-kzJFVHOhZyoD0ihZ9k3RHwm7oHKqC/j51gJecP8/ElhHP77DBvvHd+Ku01JghYo3OMEQ8DvDUve5tU2w8QJODQ==
+wt7wKbJNljn5LlNvqbu0WAAOjniFYftbFIJV3R1LPUWeUzyqxmrU+cb7ASRkcaf4tRPNXWhSo8XGs44mN9oEBQ==
 {
  "format": 1,
- "serial": 1798754071,
- "news": "Seven fighters now have six colors of their own.",
- "featured": "karate",
+ "serial": 1798760204,
+ "news": "Watch your step: the fighters now slip on Hina's soapy water.",
+ "featured": "hina",
  "launcher": {
   "version": "1.1.1",
   "platforms": {
@@ -23,6 +23,60 @@ kzJFVHOhZyoD0ihZ9k3RHwm7oHKqC/j51gJecP8/ElhHP77DBvvHd+Ku01JghYo3OMEQ8DvDUve5tU2w
   "oldest": "1.0.0"
  },
  "versions": [
+  {
+   "version": "0.23",
+   "notes": "# NEW\n- Hina's soapy water: whoever walks on it now slips and falls on their back, with new drawings for the fighters.\n- Matches can have a time limit: TIME, under the rules in VS CPU, LOCAL VERSUS and the online lobby. It is off until you choose it.\n- With 6 MINUTES, sudden death begins after 5 minutes: damage goes up by itself. At 6 minutes whoever has the most lives left wins.\n\n# FIXES\n- Lilith's card before a fight shows her own name.\n\n# ONLINE\n- If two computers ever stop agreeing on a fight, both save a file that helps to find out why.\n- 0.23 can't play online with older versions, so everybody has to update.",
+   "platforms": {
+    "darwin": {
+     "name": "fightfall-0.23-darwin.ffpack",
+     "size": 118328748,
+     "sha256": "371f700806c4fcdfb8139f8965a7cef6247a6d940e050dc8c69c4ac3fcf0efa5",
+     "sig": "wyXJg/y51SQy4vw88Qg+Q8j6We4lG2Ox7SCgb2zgbaA6mP4B7HT/7K82fPYtpB+Rn+U1zD4a9nRqGoLH/EAyBA=="
+    },
+    "windows": {
+     "name": "fightfall-0.23-windows.ffpack",
+     "size": 136558355,
+     "sha256": "176a85e3b78fc372b804700a357cd5213250c9528c3ded909b9e71434052d22c",
+     "sig": "4OmqfT43huFyQFaS67LPClhE5HcBbRLy8UNCsAJE387lukPUZwnXZX8+1AchixMUMXd4ZalqNRA2y6PH+0cIDg=="
+    }
+   },
+   "patches": [
+    {
+     "name": "fightfall-0.23-from-0.21-darwin.ffpatch",
+     "size": 8849305,
+     "sha256": "0bf4b5a74155fbb3742d59b856c4b4e3375493e6f960f07eace29387cf8f6c00",
+     "sig": "lZaYyyH6P4Mh/Khaxey+se5Ho8gYWWBliwFHk1FHDOggy3F6yXE27u3tTRiQgwR/liSGpithFRIR0pKvKkJ6CQ==",
+     "from": "0.21",
+     "system": "darwin"
+    },
+    {
+     "name": "fightfall-0.23-from-0.21-windows.ffpatch",
+     "size": 12162031,
+     "sha256": "ea5edce7de1be255bf28893273f31802d42fc4b044429799b4630f995f824b6b",
+     "sig": "m1f1pvP5qVdLcFutsOBLcyyJMtqFskfmMsI4x9itUlaITwZ5uH6WhoV7j4eVL8r26iA9MIla7Sl+c0NpPc+GAg==",
+     "from": "0.21",
+     "system": "windows"
+    },
+    {
+     "name": "fightfall-0.23-from-0.22-darwin.ffpatch",
+     "size": 994938,
+     "sha256": "5353d58934aa8f447d392d6e1711e78d31ffe1bed582fe0135d4d1c88467cba7",
+     "sig": "cH7eVKLyJQJD3C/n0NAmaDH38PphaxbkyM/nntHKdl+PmtqoGyjXDPlr4I3OqgSHeGx0GBY5UQqftcqqPOAqDw==",
+     "from": "0.22",
+     "system": "darwin"
+    },
+    {
+     "name": "fightfall-0.23-from-0.22-windows.ffpatch",
+     "size": 994161,
+     "sha256": "1e5fefa0c2b53f2da2f172ca3765144a5dafb4624a68adf38f2e5e191a93ae12",
+     "sig": "SNQ4izzpZYkWkllTo6VUHPSqigfLGf4aX9WgEDFITKqhoI1M+USP3seXoG+EIl8AAEQy/FajqsOEaT8GnOUGDg==",
+     "from": "0.22",
+     "system": "windows"
+    }
+   ],
+   "day": "2026-12-31",
+   "picture": "hina"
+  },
   {
    "version": "0.22",
    "notes": "# NEW\n- Akari, Shijima, Iraka, Ruri, Blacktail, Kage and Lilith each have six colors of their own.\n- Ruri's fire and Blacktail's ship change with their colors.\n\n# BALANCE\n- The computer on HARD plays all eight fighters about equally well in a duel.\n\n# FIXES\n- Shijima's heavy side attack no longer shows a second face.\n- The Wreck's card in the map menu shows the ship as it is now.\n- Cards in the map menu no longer show platforms that only come later in the fight.\n\n# ONLINE\n- 0.22 and 0.21 can play together.",

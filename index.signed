@@ -1,9 +1,9 @@
-/2T72mxRaNpElvjSutu3cctJ3r+qSuHYsJqR6v2VOitBlkvpkxL9UX8OWY4k1dEYhYlCUBPBfHYBKtHbnpCsDA==
+iPD0qQFl3kxO3bKKQbCAQN67CcjglzLGb5Ho7Fj5XLACNR8ZR4N/YyNrltPq/QRuxNyEEU7um06Vxl4mOxUjCw==
 {
  "format": 1,
- "serial": 1798673086,
- "news": "Ruri is drawn anew, from head to toe, and Kage has a new picture.",
- "featured": "ruri",
+ "serial": 1798731381,
+ "news": "Shion is now Lilith, with new moves, and all four maps are made anew.",
+ "featured": "shion",
  "launcher": {
   "version": "1.1.1",
   "platforms": {
@@ -23,6 +23,60 @@
   "oldest": "1.0.0"
  },
  "versions": [
+  {
+   "version": "0.21",
+   "notes": "# NEW\n- Shion is now Lilith, with a new look and new moves.\n- Her hits fill a red bar. When it is full, desire takes her for ten seconds, and she is stronger.\n- Her kiss confuses: for one second, left is right for whoever it meets.\n- All four maps are made anew. Each has a size for two players and a larger one for three and four.\n- Sword Foundry: a forge hall over a living shadow, with hands, eyes and a beast in it.\n- Drowned Temple: you fight on roofs and bell towers, and the bells swing when you hit hard.\n- Mirror City: the old houses, the bridge and the crane boat are back. With two players, the second knockout breaks the bridge.\n- The Wreck: a longer ship for three and four players.\n\n# LOOKS\n- Platforms stand on something or hang from something. None just floats.\n- Lilith has one face in every pose, and it shows what she feels.\n- Ruri has a bandage on her right arm only.\n- When somebody falls in a duel, the camera stays a moment, so you see where.\n\n# FIXES\n- The Wreck: what looks solid can be stood on, and no platform is half invisible.\n\n# ONLINE\n- Everybody needs 0.21 to play together.",
+   "platforms": {
+    "darwin": {
+     "name": "fightfall-0.21-darwin.ffpack",
+     "size": 118170328,
+     "sha256": "6d3280a9f424474ec9e99630fc09c8943152c753c537a11c209d9f188f3c3ea4",
+     "sig": "/56IDkNPlzaZY59GjaxPY39HqAvWlHjgH5uLlVbVu+fKlf8lfRt37rPknTOaFHhdk4OXTjoxu83rWR7AxOWoAA=="
+    },
+    "windows": {
+     "name": "fightfall-0.21-windows.ffpack",
+     "size": 133513759,
+     "sha256": "2e370414935a229be510fbc0fbeeb3eb8a0cf112791a59af34c7921d11d25db8",
+     "sig": "zRypoqln69p90HIXqH8jJxXjXfUqdDnkpReIYF1GTbRSBX77fAlRrDTW4BjQkO3YShXlETwynBxU8JHkRxvFBA=="
+    }
+   },
+   "patches": [
+    {
+     "name": "fightfall-0.21-from-0.19-darwin.ffpatch",
+     "size": 94524323,
+     "sha256": "68e04544dd35274e8a33427ef53d83c74fe9c7915bf1eb5fa6f43180859ff750",
+     "sig": "gW8zJgI8Nb/JEN5p8rWKDHzGG4fCUEvZVOZ359T9+gXY/ms9FqLM7E82X2S9qXJIqmUmm5QDft0iZAkPwX6kCQ==",
+     "from": "0.19",
+     "system": "darwin"
+    },
+    {
+     "name": "fightfall-0.21-from-0.19-windows.ffpatch",
+     "size": 94523113,
+     "sha256": "4b095f906e92dfeaca769eb3bd4e4838f34f093cf3c63e1d75cdcbf558ff8bd3",
+     "sig": "cO/bHqq4KMcMuDia4OFGktf8+FCF0l9n1Ov1wehZlGvlpNwpOOQjAguFlQ7B5xYNJY862N7ANaLGesD6Qgv1DA==",
+     "from": "0.19",
+     "system": "windows"
+    },
+    {
+     "name": "fightfall-0.21-from-0.20-darwin.ffpatch",
+     "size": 8142251,
+     "sha256": "d9d0eae1e81907df3805654b523ba8e2ece344f67f0fbd4437afcd23efa3f943",
+     "sig": "QI/tBImVZg3Yg32swNXiOGZoEbjR/yyp6Cl4jkQnf7+jWfPbwPMeOUMo3mgJGfgbU83b9l5I5+SpMQv988uTCQ==",
+     "from": "0.20",
+     "system": "darwin"
+    },
+    {
+     "name": "fightfall-0.21-from-0.20-windows.ffpatch",
+     "size": 8141499,
+     "sha256": "fd8e7a6e2b92b29537d2b445db693fd4078011010b68c43e08e3fbb100617b44",
+     "sig": "604K8CC5vAw6IFGq5jGFVBccZGYzhY7eo/qU7EnX96+rlw5T+qVP7rskPalBLrYElV3GsULOFNPaBqohULpjAA==",
+     "from": "0.20",
+     "system": "windows"
+    }
+   ],
+   "day": "2026-12-31",
+   "picture": "shion"
+  },
   {
    "version": "0.20",
    "notes": "# NEW\n- Ruri is drawn anew, from head to toe: a new face, a sleeveless kimono with blue flames, bandaged arms and wooden sandals.\n- Every pose of hers is new, and so are her big picture and her part in the opening film.\n\n# LOOKS\n- Ruri's fire now reaches exactly as far as her blows hit.\n- Her claw and heavy attacks leave real blue fire behind.\n- Her sprint has twice as many drawings.\n- Kage has a new big picture, with one hand raised like a snake.\n\n# BALANCE\n- Ruri can now be hit in the face while she runs. High attacks used to go through it.\n\n# ONLINE\n- Everybody needs 0.20 to play together.",

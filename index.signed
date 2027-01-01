@@ -1,7 +1,7 @@
-mLKrk8sDaegWJhhyz6vmyYNiYEdGX8x5BgWoOYvqHzOZwmsdqrKO5PwOjk5wAvRXNAFDtpAgBqUj5TETmYlFAg==
+i/ZTuRoh47PC70vWVaF51UUFJ4uYjDBUNZbEEj3UiO7ZOTnTdxDQCgBJjdB1Vz2X/4qybz1t18ZqffAq2aieCw==
 {
  "format": 1,
- "serial": 1798809763,
+ "serial": 1798809850,
  "news": "A newer launcher shows the news. This one gets it by itself: close it and open it again.",
  "launcher": {
   "version": "1.2.0",
@@ -22,6 +22,59 @@ mLKrk8sDaegWJhhyz6vmyYNiYEdGX8x5BgWoOYvqHzOZwmsdqrKO5PwOjk5wAvRXNAFDtpAgBqUj5TET
   "oldest": "1.0.0"
  },
  "versions": [
+  {
+   "version": "0.24",
+   "notes": "- Close the launcher and open it again. The newer one shows the patch notes.",
+   "platforms": {
+    "darwin": {
+     "name": "fightfall-0.24-darwin.ffpack",
+     "size": 127407047,
+     "sha256": "718225fe66cc1848dbcfe949e2a6aa30111052160f253dc3a5148d07046d9929",
+     "sig": "aBJaFTLGx7HfQHTazYgb7dSch6rpaJ+QP/uFTGeBybgVM7Qg9Ygwr4zAnssWpI0aAcE2ATHdzDPufyBnxfk/BA=="
+    },
+    "windows": {
+     "name": "fightfall-0.24-windows.ffpack",
+     "size": 145636544,
+     "sha256": "2ddd9cbb3cb8c2d4962178d938781d03821b10606f49d1aece44245aa7dfb4b1",
+     "sig": "pN3Tofk/9jCqqEVQndBBSqO7YzF49LZd5pIvrXLgPH7a1CFpP5/vPFRCFoRQNkrwKSyopPYlegX2RL976oC/Bg=="
+    }
+   },
+   "patches": [
+    {
+     "name": "fightfall-0.24-from-0.22-darwin.ffpatch",
+     "size": 10892040,
+     "sha256": "c7af71c97ccb072abdb78633aaa0452d6e9864f82e6a6a5f14852575ca4d606b",
+     "sig": "awfj1tmfaa5ptk73l9XNpNnNVfTr19AwjlOfGZwgiCcIW1X4P0g4PG7r8opokUy6cTwDu2R4smHC7OwqPWTiDA==",
+     "from": "0.22",
+     "system": "darwin"
+    },
+    {
+     "name": "fightfall-0.24-from-0.22-windows.ffpatch",
+     "size": 10891236,
+     "sha256": "d30e2ea0a80ca70580fa5e4582e486490ac7d15bc479ea9e30dc30278258b479",
+     "sig": "n0pDMlcoyrNjgOUDpSfcj9OCMRrY3Xn2q8c+4uBAwB4xd/VJM3RTL2YhCWLRwVXgLwWvbzcKSJRdYOUzMA2tCg==",
+     "from": "0.22",
+     "system": "windows"
+    },
+    {
+     "name": "fightfall-0.24-from-0.23-darwin.ffpatch",
+     "size": 10733586,
+     "sha256": "43844b96ef9e8cb8825390d6fa14621bc30037009b7fdc5aa9c85cbea72b2e50",
+     "sig": "AdNiBtWTqJjitnChU+EvNPntSKumEsz8aodK87sZrIPZSuv8Vv52Sr1CMveST6B/Dz2+2HsT89h29sstoOrZCw==",
+     "from": "0.23",
+     "system": "darwin"
+    },
+    {
+     "name": "fightfall-0.24-from-0.23-windows.ffpatch",
+     "size": 10732811,
+     "sha256": "e88a6bf0b804739ead247813585e7f3b81d485f91a5bdcd99619c23464aa1e4b",
+     "sig": "FLw1Sp/2WoFfqKXRdgOTSwAKwIcGubDngFKkQL6IH1Ai/rOalpQQxy5kuGewaHAN7TEKY1yTUpwlMpqYb4prDg==",
+     "from": "0.23",
+     "system": "windows"
+    }
+   ],
+   "day": "2027-01-01"
+  },
   {
    "version": "0.23",
    "notes": "- Close the launcher and open it again. The newer one shows the patch notes.",

@@ -1,23 +1,22 @@
-wt7wKbJNljn5LlNvqbu0WAAOjniFYftbFIJV3R1LPUWeUzyqxmrU+cb7ASRkcaf4tRPNXWhSo8XGs44mN9oEBQ==
+mLKrk8sDaegWJhhyz6vmyYNiYEdGX8x5BgWoOYvqHzOZwmsdqrKO5PwOjk5wAvRXNAFDtpAgBqUj5TETmYlFAg==
 {
  "format": 1,
- "serial": 1798760204,
- "news": "Watch your step: the fighters now slip on Hina's soapy water.",
- "featured": "hina",
+ "serial": 1798809763,
+ "news": "A newer launcher shows the news. This one gets it by itself: close it and open it again.",
  "launcher": {
-  "version": "1.1.1",
+  "version": "1.2.0",
   "platforms": {
    "darwin": {
-    "name": "launcher-1.1.1-darwin.ffsealed",
-    "size": 5156715,
-    "sha256": "508c0b26697858b09de49e93a5380859004cd80b82ed8ace683ee5b0115c9b5b",
-    "sig": "QH4Ju+SBf6qn96KKxtlECrGtc3nYGDcO4e4RGEMdH1b3vqSDdijCywCyfs8WUbk0h+FkKGFyB3yS1275P6VCBw=="
+    "name": "launcher-1.2.0-darwin.ffsealed",
+    "size": 5225128,
+    "sha256": "0eb0ebaafe8e048b261e3c2fa4f04a234f1fee68aed7c4f2c3a109da9d2c0106",
+    "sig": "8hwGi9Zne5vo/YnVKMD2E1OI8bkeiY95aDpsD0iqi8berW8CRYRcodOeVYZ93BlXHIjvrIp+usZNZsroGYljAQ=="
    },
    "windows": {
-    "name": "launcher-1.1.1-windows.ffsealed",
-    "size": 5497889,
-    "sha256": "3b1f789ebad98235616d112dd3c36c4e8fc7a4432869722546842942225ae710",
-    "sig": "rtcaH4mHZiisb2UGFeu3cMDyBQzLleIiozu4y6wFQwfvzgh1sdl4hJGopE5BqaGW9oT65fXVIeWmdOQAoP8GBg=="
+    "name": "launcher-1.2.0-windows.ffsealed",
+    "size": 5568033,
+    "sha256": "5deed83ec8cef2b534a7f8adb867fd5c48cb12944ab280441c0aa1d1652a7f9a",
+    "sig": "lbt1tUYlJQzB1WnnghzOjO9vGbA46p1FfE+XY0mfC/hZvbJI4lnYIKokonQODhHocOkn9ckRHwIu5a0FvGzMDA=="
    }
   },
   "oldest": "1.0.0"
@@ -25,7 +24,7 @@ wt7wKbJNljn5LlNvqbu0WAAOjniFYftbFIJV3R1LPUWeUzyqxmrU+cb7ASRkcaf4tRPNXWhSo8XGs44m
  "versions": [
   {
    "version": "0.23",
-   "notes": "# NEW\n- Hina's soapy water: whoever walks on it now slips and falls on their back, with new drawings for the fighters.\n- Matches can have a time limit: TIME, under the rules in VS CPU, LOCAL VERSUS and the online lobby. It is off until you choose it.\n- With 6 MINUTES, sudden death begins after 5 minutes: damage goes up by itself. At 6 minutes whoever has the most lives left wins.\n\n# FIXES\n- Lilith's card before a fight shows her own name.\n\n# ONLINE\n- If two computers ever stop agreeing on a fight, both save a file that helps to find out why.\n- 0.23 can't play online with older versions, so everybody has to update.",
+   "notes": "- Close the launcher and open it again. The newer one shows the patch notes.",
    "platforms": {
     "darwin": {
      "name": "fightfall-0.23-darwin.ffpack",
@@ -74,12 +73,11 @@ wt7wKbJNljn5LlNvqbu0WAAOjniFYftbFIJV3R1LPUWeUzyqxmrU+cb7ASRkcaf4tRPNXWhSo8XGs44m
      "system": "windows"
     }
    ],
-   "day": "2026-12-31",
-   "picture": "hina"
+   "day": "2026-12-31"
   },
   {
    "version": "0.22",
-   "notes": "# NEW\n- Akari, Shijima, Iraka, Ruri, Blacktail, Kage and Lilith each have six colors of their own.\n- Ruri's fire and Blacktail's ship change with their colors.\n\n# BALANCE\n- The computer on HARD plays all eight fighters about equally well in a duel.\n\n# FIXES\n- Shijima's heavy side attack no longer shows a second face.\n- The Wreck's card in the map menu shows the ship as it is now.\n- Cards in the map menu no longer show platforms that only come later in the fight.\n\n# ONLINE\n- 0.22 and 0.21 can play together.",
+   "notes": "- Close the launcher and open it again. The newer one shows the patch notes.",
    "platforms": {
     "darwin": {
      "name": "fightfall-0.22-darwin.ffpack",
@@ -128,12 +126,11 @@ wt7wKbJNljn5LlNvqbu0WAAOjniFYftbFIJV3R1LPUWeUzyqxmrU+cb7ASRkcaf4tRPNXWhSo8XGs44m
      "system": "windows"
     }
    ],
-   "day": "2026-12-31",
-   "picture": "karate"
+   "day": "2026-12-31"
   },
   {
    "version": "0.21",
-   "notes": "# NEW\n- Shion is now Lilith, with a new look and new moves.\n- Her hits fill a red bar. When it is full, desire takes her for ten seconds, and she is stronger.\n- Her kiss confuses: for one second, left is right for whoever it meets.\n- All four maps are made anew. Each has a size for two players and a larger one for three and four.\n- Sword Foundry: a forge hall over a living shadow, with hands, eyes and a beast in it.\n- Drowned Temple: you fight on roofs and bell towers, and the bells swing when you hit hard.\n- Mirror City: the old houses, the bridge and the crane boat are back. With two players, the second knockout breaks the bridge.\n- The Wreck: a longer ship for three and four players.\n\n# LOOKS\n- Platforms stand on something or hang from something. None just floats.\n- Lilith has one face in every pose, and it shows what she feels.\n- Ruri has a bandage on her right arm only.\n- When somebody falls in a duel, the camera stays a moment, so you see where.\n\n# FIXES\n- The Wreck: what looks solid can be stood on, and no platform is half invisible.\n\n# ONLINE\n- Everybody needs 0.21 to play together.",
+   "notes": "- Close the launcher and open it again. The newer one shows the patch notes.",
    "platforms": {
     "darwin": {
      "name": "fightfall-0.21-darwin.ffpack",
@@ -182,12 +179,11 @@ wt7wKbJNljn5LlNvqbu0WAAOjniFYftbFIJV3R1LPUWeUzyqxmrU+cb7ASRkcaf4tRPNXWhSo8XGs44m
      "system": "windows"
     }
    ],
-   "day": "2026-12-31",
-   "picture": "shion"
+   "day": "2026-12-31"
   },
   {
    "version": "0.20",
-   "notes": "# NEW\n- Ruri is drawn anew, from head to toe: a new face, a sleeveless kimono with blue flames, bandaged arms and wooden sandals.\n- Every pose of hers is new, and so are her big picture and her part in the opening film.\n\n# LOOKS\n- Ruri's fire now reaches exactly as far as her blows hit.\n- Her claw and heavy attacks leave real blue fire behind.\n- Her sprint has twice as many drawings.\n- Kage has a new big picture, with one hand raised like a snake.\n\n# BALANCE\n- Ruri can now be hit in the face while she runs. High attacks used to go through it.\n\n# ONLINE\n- Everybody needs 0.20 to play together.",
+   "notes": "- Close the launcher and open it again. The newer one shows the patch notes.",
    "platforms": {
     "darwin": {
      "name": "fightfall-0.20-darwin.ffpack",
@@ -220,12 +216,11 @@ wt7wKbJNljn5LlNvqbu0WAAOjniFYftbFIJV3R1LPUWeUzyqxmrU+cb7ASRkcaf4tRPNXWhSo8XGs44m
      "system": "windows"
     }
    ],
-   "day": "2026-12-30",
-   "picture": "ruri"
+   "day": "2026-12-30"
   },
   {
    "version": "0.19",
-   "notes": "# NEW\n- New super moves: Kage calls a king cobra out of the mist, Blacktail's ship breaks out of a wave, and Shion's giant bat bites the heart.\n- A new opening film: one lantern goes through the night, past all eight fighters.\n- All menus, the lobby, the versus screen and the results are new, in ink and paper.\n- Choose your fighter and color with one press. All eight stand in one row.\n- The tutorial has twelve small steps, with parries, grabs and breaking free.\n\n# LOOKS\n- New faces in every pose for Ruri, Kage, Blacktail and Shion.\n- Shijima has his true colors back: natural skin and a steel blade.\n- Ruri's broken chain is gone.\n- The maps are calmer, so you see the fighters better.\n\n# BALANCE\n- All eight fighters win more evenly, also against the computer and with four players.\n- Iraka's orb pulls only once in a combo. The next one throws them off.\n- Whatever is thrown at you is gone once you parry it.\n- Shion's dive ends in a slam on both sides.\n- Ruri's tapped down heavy is a small, slow fire along the ground.\n- Hina's shrine gate comes down twice as fast.\n\n# ONLINE\n- The lobby tells you what to do now, and how good the connection is.\n- To join, it offers the code you copied.\n- The fight goes on at full pace while the options are open.\n- Everybody needs 0.19 to play together.\n\n# FIXES\n- With three or four players in a small window, the camera shows all of them.\n- LOCAL VERSUS against the computer no longer gets stuck.\n- FLASH EFFECTS and SCREEN SHAKE are respected in more places.\n- A damaged settings file no longer loses everything.\n- The clock counts real seconds.",
+   "notes": "- Close the launcher and open it again. The newer one shows the patch notes.",
    "platforms": {
     "darwin": {
      "name": "fightfall-0.19-darwin.ffpack",
@@ -240,8 +235,7 @@ wt7wKbJNljn5LlNvqbu0WAAOjniFYftbFIJV3R1LPUWeUzyqxmrU+cb7ASRkcaf4tRPNXWhSo8XGs44m
      "sig": "EDtSVR/ARAVb+xYwUW0UumOjDjRQ9RwxPZOtjbBB06JoEaujJHZZBqDt6zlUt+hXCh9WoiuQrK7YQJhf2Bb6BQ=="
     }
    },
-   "day": "2026-12-30",
-   "picture": "shion"
+   "day": "2026-12-30"
   }
  ]
 }
